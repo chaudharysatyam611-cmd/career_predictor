@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="glass">
+
+<h1>Your Career Prediction</h1>
+
+<h2>{{career}}</h2>
+
+<p>Score: {{score}} / 50</p>
+
+<pre>{{details}}</pre>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+<script>
+
+new Chart(document.getElementById("chart"),{
+
+type:"doughnut",
+
+data:{
+labels:["Score","Remaining"],
+datasets:[{
+data:[{{score}},50-{{score}}]
+}]
+}
+
+})
+
+</script>
+
+</body>
+</html>

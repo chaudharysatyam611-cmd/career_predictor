@@ -1,0 +1,175 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
+body{
+
+font-family:Poppins;
+color:white;
+text-align:center;
+
+/* High resolution background image */
+
+background-image:url("https://images.unsplash.com/photo-1620712943543-bcc4688e7485");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+
+}
+
+.hero{
+margin-top:200px;
+}
+
+.btn{
+padding:15px 40px;
+background:#2563eb;
+color:white;
+border-radius:30px;
+text-decoration:none;
+}
+
+.glass{
+width:350px;
+margin:auto;
+margin-top:120px;
+padding:40px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(20px);
+border-radius:20px;
+}
+
+.quiz{
+width:70%;
+margin:auto;
+margin-top:60px;
+}
+
+.progress{
+height:10px;
+background:#1e293b;
+margin-bottom:20px;
+}
+
+#bar{
+height:10px;
+width:0%;
+background:#22c55e;
+}
+/* Homepage background */
+
+.hero{
+
+background-image:url("https://images.unsplash.com/photo-1677442136019-21780ecad995");
+
+background-size:cover;
+background-position:center;
+padding:150px 0;
+
+}
+
+
+/* Registration page background */
+
+.glass{
+
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(20px);
+
+background-image:url("https://images.unsplash.com/photo-1550751827-4bd374c3f58b");
+
+background-size:cover;
+background-position:center;
+
+}
+
+
+/* Quiz page background */
+
+.quiz{
+
+background-image:url("https://images.unsplash.com/photo-1555949963-aa79dcee981c");
+
+background-size:cover;
+background-position:center;
+
+padding:40px;
+
+}
+/* Contact information at bottom of homepage */
+
+/* Contact info with social icons */
+
+/* Footer Contact + Social Icons */
+
+/* Professional Footer with Social Icons */
+
+body::after{
+
+content:"  Satyam Chaudhary  |  📞 +91 9935385641  |  ✉ chaudharysatyam611@gmail.com  |   \f09b   \f08c   \f16d  ";
+
+font-family:"Font Awesome 6 Brands","Font Awesome 6 Free",sans-serif;
+
+position:fixed;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+text-align:center;
+
+font-size:18px;
+
+color:white;
+
+background:rgba(0,0,0,0.75);
+
+padding:12px;
+
+letter-spacing:2px;
+
+transition:0.4s;
+
+}
+
+/* Glow effect */
+
+body::after:hover{
+
+color:#00ffff;
+
+text-shadow:0 0 10px #00ffff,
+            0 0 20px #00ffff,
+            0 0 30px #00ffff;
+
+}
+/* Student Leaderboard Panel */
+/* Leaderboard at bottom */
+
+/* Automatic leaderboard panel */
+
+body::after{
+
+content:"🏆 Top Students Leaderboard";
+
+position:fixed;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+background:rgba(0,0,0,0.85);
+
+color:white;
+
+padding:15px;
+
+font-size:18px;
+
+text-align:center;
+
+}

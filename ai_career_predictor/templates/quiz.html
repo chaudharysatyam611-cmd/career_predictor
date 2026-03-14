@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="quiz">
+
+<h2>AI GK Quiz</h2>
+
+<div class="progress">
+<div id="bar"></div>
+</div>
+
+<form method="POST">
+
+{% for q in questions %}
+
+<p>{{loop.index}}. {{q}}</p>
+
+<input name="q{{loop.index}}" onkeyup="updateProgress()">
+
+{% endfor %}
+
+<button>Submit</button>
+
+</form>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
